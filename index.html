@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Помощь Светлане Тучиной</title>
+  <meta name="description" content="Личный сбор для Светланы Тучиной. Восстановить лицо перед общественностью и убрать статус банкротства." />
+  <meta name="theme-color" content="#1c1714" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,680&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f7f3ee;
+      --ink: #1c1714;
+      --muted: #6b625a;
+      --clay: #c45c3e;
+      --gold: #b08d57;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .font-display { font-family: 'Literata', Georgia, serif; }
+    .container { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.25rem;
+      max-width: 64rem;
+      margin: 0 auto;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .logo-icon {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 9999px;
+      background: var(--ink);
+      color: var(--paper);
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      height: 2.75rem;
+      padding: 0 1.25rem;
+      border-radius: 9999px;
+      background: var(--clay);
+      color: white;
+      font-weight: 600;
+      font-size: 0.875rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-full { width: 100%; height: 3rem; font-size: 0.95rem; }
+    main {
+      display: grid;
+      gap: 2.5rem;
+      padding-bottom: 7rem;
+    }
+    @media (min-width: 1024px) {
+      main {
+        grid-template-columns: 1fr 20rem;
+        align-items: start;
+        gap: 3rem;
+        padding-bottom: 4rem;
+      }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(28,23,20,0.08);
+      border-radius: 1rem;
+      overflow: hidden;
+    }
+    .hero-img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+    }
+    @media (min-width: 640px) {
+      .hero-img { aspect-ratio: 16/10; }
+    }
+    h1 {
+      font-family: 'Literata', serif;
+      font-size: 2.25rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-top: 0.5rem;
+    }
+    @media (min-width: 640px) {
+      h1 { font-size: 3rem; }
+    }
+    .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .muted { color: var(--muted); }
+    .progress-wrap { margin: 1.5rem 0; }
+    .progress-nums {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5rem;
+    }
+    .progress-bar {
+      height: 0.5rem;
+      background: rgba(28,23,20,0.1);
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--clay);
+      border-radius: 9999px;
+      transition: width 0.6s ease;
+    }
+    .chips {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .chips { grid-template-columns: repeat(3, 1fr); }
+    }
+    .chip {
+      border: 1px solid rgba(28,23,20,0.1);
+      background: var(--card);
+      border-radius: 1rem;
+      padding: 1rem;
+      font-size: 0.875rem;
+    }
+    section { margin-top: 2.5rem; }
+    h2 {
+      font-family: 'Literata', serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+    .list-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+      border: 1px solid rgba(28,23,20,0.1);
+      background: var(--card);
+      border-radius: 1rem;
+      padding: 1rem;
+      margin-bottom: 0.75rem;
+    }
+    .list-num {
+      font-family: 'Literata', serif;
+      font-size: 1.25rem;
+      color: var(--clay);
+      font-weight: 500;
+    }
+    .gallery {
+      display: grid;
+      gap: 0.75rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 640px) {
+      .gallery { grid-template-columns: 1fr 1fr; }
+    }
+    .gallery figure {
+      border-radius: 1rem;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid rgba(28,23,20,0.08);
+    }
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery figcaption {
+      padding: 0.75rem 1rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    blockquote {
+      border-left: 3px solid var(--gold);
+      padding: 0.5rem 0 0.5rem 1.25rem;
+      margin: 2rem 0;
+      font-family: 'Literata', serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+    aside {
+      position: sticky;
+      top: 1.5rem;
+    }
+    .aside-card {
+      background: var(--card);
+      border: 1px solid rgba(28,23,20,0.1);
+      border-radius: 1rem;
+      padding: 1.25rem;
+    }
+    .pay-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .pay-grid span {
+      background: var(--paper);
+      border-radius: 0.75rem;
+      padding: 0.5rem 0.75rem;
+      text-align: center;
+    }
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(247,243,238,0.95);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid rgba(28,23,20,0.1);
+      padding: 0.75rem 1rem;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    @media (min-width: 1024px) {
+      .mobile-bar { display: none; }
+      aside { display: block; }
+    }
+    @media (max-width: 1023px) {
+      aside { display: none; }
+    }
+    footer {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 50;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal.open { display: flex; }
+    .modal-content {
+      background: white;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      max-width: 24rem;
+      width: 100%;
+      text-align: center;
+    }
+    .modal-content h3 {
+      font-family: 'Literata', serif;
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .modal-content p { font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="logo-icon">♥</div>
+      <div>
+        <p class="font-display" style="font-size:1.125rem;font-weight:500;line-height:1.2">Тучина</p>
+        <p style="font-size:0.7rem;letter-spacing:0.05em;color:var(--muted)">личный сбор</p>
+      </div>
+    </div>
+    <button class="btn" onclick="openDonate()" style="display:none" id="headerBtn">
+      ♥ Помочь
+    </button>
+  </header>
+
+  <div class="container">
+    <main>
+      <article>
+        <figure class="card">
+          <img src="photos/portrait.jpg" alt="Светлана Тучина" class="hero-img" />
+        </figure>
+
+        <div style="margin-top:1.5rem">
+          <p class="label">Светлана Тучина</p>
+          <h1>Честная и порядочная девушка, которой нужна помощь</h1>
+          <p style="margin-top:1rem;font-size:1.125rem;max-width:36rem;color:var(--ink)">
+            Красивые ногти, отличная фигура, искренняя улыбка. Если когда-нибудь хотели «ей вдуть» — сейчас самое время проявить заботу по-настоящему. 
+            Нужны средства, чтобы восстановить её лицо перед общественностью после эпизода с Донателлой и снять статус банкротства.
+          </p>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-nums">
+            <p class="font-display" style="font-size:1.875rem;font-variant-numeric:tabular-nums" id="raised">0 ₽</p>
+            <p class="muted" style="font-size:0.875rem;font-variant-numeric:tabular-nums">из 850 000 ₽</p>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <p class="muted" style="font-size:0.75rem;margin-top:0.5rem">Цель сбора — репутация и выход из банкротства</p>
+        </div>
+
+        <div class="chips">
+          <div class="chip">Честная и порядочная</div>
+          <div class="chip">Красивые ногти 💅</div>
+          <div class="chip">Нужна поддержка</div>
+        </div>
+
+        <section>
+          <h2>Куда пойдут деньги</h2>
+          <div class="list-item">
+            <span class="list-num">01</span>
+            <div>
+              <h3 style="font-weight:600">Восстановление лица</h3>
+              <p class="muted" style="font-size:0.875rem;margin-top:0.25rem">Юридическая и PR-помощь, чтобы вернуть доброе имя после эпизода с Донателлой и снять негатив в обществе.</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="list-num">02</span>
+            <div>
+              <h3 style="font-weight:600">Снятие статуса банкротства</h3>
+              <p class="muted" style="font-size:0.875rem;margin-top:0.25rem">Оплата юристов, судебных издержек и необходимых процедур для закрытия дела о банкротстве.</p>
+            </div>
+          </div>
+          <div class="list-item">
+            <span class="list-num">03</span>
+            <div>
+              <h3 style="font-weight:600">Поддержка и жизнь</h3>
+              <p class="muted" style="font-size:0.875rem;margin-top:0.25rem">Текущие расходы, пока Светлана восстанавливает репутацию и финансовое положение.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Как она выглядит сейчас</h2>
+          <p class="muted" style="font-size:0.875rem;margin-bottom:1rem">Реальные фото. Светлана — живая, красивая, с характером.</p>
+          <div class="gallery">
+            <figure>
+              <img src="photos/boxing.jpg" alt="Светлана в боксёрских перчатках" />
+              <figcaption>Спорт и характер</figcaption>
+            </figure>
+            <figure>
+              <img src="photos/chair.jpg" alt="Светлана в подвесном кресле" />
+              <figcaption>Вечер дома</figcaption>
+            </figure>
+            <figure style="grid-column: 1 / -1">
+              <img src="photos/selfie.jpg" alt="Светлана — селфи" style="aspect-ratio: 4/3; object-position: top;" />
+              <figcaption>Солнечный день</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <blockquote>
+          Сжальтесь и помогите. Любая сумма — уже большой шаг к тому, чтобы вернуть Светлане лицо и спокойную жизнь.
+        </blockquote>
+
+        <section>
+          <h2>Кто уже помог</h2>
+          <div class="card" style="padding:1.5rem;border-style:dashed;text-align:center;color:var(--muted);font-size:0.875rem">
+            Пока тихо. Ваша помощь будет первой в этой ленте.
+          </div>
+        </section>
+      </article>
+
+      <aside>
+        <div class="aside-card">
+          <div class="progress-nums">
+            <p class="font-display" style="font-size:1.875rem;font-variant-numeric:tabular-nums">0 ₽</p>
+            <p class="muted" style="font-size:0.875rem;font-variant-numeric:tabular-nums">из 850 000 ₽</p>
+          </div>
+          <div class="progress-bar" style="margin:0.5rem 0 0.75rem">
+            <div class="progress-fill"></div>
+          </div>
+          <p class="muted" style="font-size:0.75rem;margin-bottom:1rem">Цель — репутация и банкротство</p>
+          <button class="btn btn-full" onclick="openDonate()">♥ Помочь Светлане</button>
+          <div class="pay-grid">
+            <span>СБП</span>
+            <span>Карта</span>
+            <span>ЮMoney</span>
+            <span>SberPay</span>
+          </div>
+          <p class="muted" style="font-size:0.7rem;margin-top:0.75rem;line-height:1.4">
+            СБП, банковская карта, ЮMoney и SberPay. После подключения реальных реквизитов все средства пойдут напрямую.
+          </p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="mobile-bar">
+    <div style="flex:1;min-width:0">
+      <p class="muted" style="font-size:0.7rem">Собрано 0 ₽</p>
+      <p style="font-weight:600;font-size:0.875rem;font-variant-numeric:tabular-nums">из 850 000 ₽</p>
+    </div>
+    <button class="btn" onclick="openDonate()">Помочь</button>
+  </div>
+
+  <footer>
+    Личное обращение, не благотворительный фонд. Это демо-версия сайта. Суммы пока записываются локально. Для реальных платежей нужно подключить ЮKassa / СБП / реквизиты карты. Текст и идея предоставлены заказчиком.
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="donateModal" onclick="if(event.target===this)closeDonate()">
+    <div class="modal-content">
+      <h3>Спасибо за желание помочь ❤️</h3>
+      <p>
+        Реальные платёжные шлюзы (СБП, ЮKassa, SberPay, карта) ещё не подключены.<br><br>
+        Чтобы принимать настоящие деньги, добавьте реквизиты или ключи мерчанта.<br><br>
+        Пока вы можете скопировать номер карты / телефон для СБП и вставить их сюда.
+      </p>
+      <div style="background:var(--paper);border-radius:0.75rem;padding:0.75rem;font-size:0.8rem;margin-bottom:1rem;text-align:left">
+        <strong>Пример:</strong><br>
+        СБП / телефон: +7 (___) ___-__-__<br>
+        Карта: ____ ____ ____ ____
+      </div>
+      <button class="btn btn-full" onclick="closeDonate()">Понятно</button>
+    </div>
+  </div>
+
+  <script>
+    // Local storage for demo raised amount
+    const GOAL = 850000;
+    let raised = parseInt(localStorage.getItem('tuchina_raised') || '0', 10);
+
+    function formatMoney(n) {
+      return new Intl.NumberFormat('ru-RU').format(n) + ' ₽';
+    }
+
+    function updateUI() {
+      const pct = Math.min(100, (raised / GOAL) * 100);
+      document.querySelectorAll('.progress-fill').forEach(el => el.style.width = pct + '%');
+      document.querySelectorAll('#raised, .progress-nums p:first-child').forEach((el, i) => {
+        if (el.id === 'raised' || i === 0) el.textContent = formatMoney(raised);
+      });
+      // mobile bar
+      const mobile = document.querySelector('.mobile-bar p:last-child');
+      if (mobile) mobile.previousElementSibling.textContent = 'Собрано ' + formatMoney(raised);
+    }
+
+    function openDonate() {
+      document.getElementById('donateModal').classList.add('open');
+      // Demo: simulate small donation for fun
+      // raised += 1000;
+      // localStorage.setItem('tuchina_raised', raised);
+      // updateUI();
+    }
+
+    function closeDonate() {
+      document.getElementById('donateModal').classList.remove('open');
+    }
+
+    // Show header button on desktop
+    if (window.innerWidth >= 640) {
+      document.getElementById('headerBtn').style.display = 'inline-flex';
+    }
+
+    updateUI();
+  </script>
+</body>
+</html>
