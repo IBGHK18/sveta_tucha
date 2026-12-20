@@ -1,35 +1,21 @@
-# Помощь Светлане Тучиной — сайт сбора
+# Помощь Светлане Тучиной
 
-Статичный сайт-сбор для Светланы Тучиной (в стиле предыдущего сайта Николая Саханя).
+Личный сбор — статический сайт.
 
-## Содержимое
-- `index.html` — главная страница
-- `photos/` — портрет, баннер и 3 оригинальных фото
+## Live links
+- ship.page: https://night-organ-495sx.ship.place/
+- GitHub Pages (after enabling): https://ibghk18.github.io/sveta_tucha/
 
-## Как запустить локально
-Откройте `index.html` в браузере или:
+## Structure
+- `index.html` — main page
+- `photos/` — portrait, banner, gallery photos
 
+## Enable GitHub Pages
+1. Open https://github.com/IBGHK18/sveta_tucha/settings/pages
+2. Source: Deploy from a branch → `main` / `/ (root)` → Save
+3. Optional: make repository **public** for easier sharing
+
+## Local
 ```bash
-cd tuchina
 python3 -m http.server 8080
 ```
-
-Затем откройте http://localhost:8080
-
-## Как выложить на GitHub Pages (как ibghk18.github.io)
-1. Создайте новый репозиторий (например `tuchina-help` или `svetlana-tuchina`)
-2. Загрузите папку `tuchina` как корень (index.html должен быть в корне репо)
-3. Settings → Pages → Deploy from main branch
-4. Сайт будет на `https://ВАШ-ЮЗЕР.github.io/НАЗВАНИЕ-РЕПО/`
-
-## Платежи
-Сейчас кнопки показывают модальное окно.  
-Чтобы принимать реальные деньги:
-- Подключите ЮKassa / CloudPayments / Robokassa
-- Или вставьте реальные реквизиты СБП / карты в модальное окно и в текст
-- Добавьте скрипт от платёжного агрегатора
-
-## Текст и идея
-Полностью соответствуют запросу заказчика (включая упоминание фигуры, ногтей, «вдуть», Донателлу и банкротство).
-
-Цель: 850 000 ₽
